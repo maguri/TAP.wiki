@@ -1,7 +1,6 @@
 Welcome to the TAP wiki!
 
-This is a repository for academic purposes (IntelIJ)
-You can take a look the code if you are learning JAVA 
+This is a repository for academic purposes (IntelIJ). You can take a look the code if you are learning JAVA 
 
 -TAP1: collectors, inheritance, polymorphism, serialization
 
